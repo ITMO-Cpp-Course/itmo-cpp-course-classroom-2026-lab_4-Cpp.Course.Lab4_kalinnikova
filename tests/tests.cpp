@@ -109,3 +109,4 @@ TEST_CASE("ResourceManager cache", "[manager]")
         REQUIRE(res_new.use_count() == 1);
     }
 }
+// trigger
