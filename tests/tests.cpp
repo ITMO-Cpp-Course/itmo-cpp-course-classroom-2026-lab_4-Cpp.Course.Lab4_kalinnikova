@@ -1,5 +1,5 @@
-#include <catch2/catch_all.hpp>
 #include "resource_core.hpp"
+#include <catch2/catch_all.hpp>
 #include <fstream>
 
 using namespace lab4::resource;
@@ -70,7 +70,6 @@ TEST_CASE("FileHandle RAII", "[filehandle]")
     }
 }
 
-
 TEST_CASE("ResourceManager cache", "[manager]")
 {
     std::string filename = "test_manager.txt";
@@ -109,4 +108,3 @@ TEST_CASE("ResourceManager cache", "[manager]")
         REQUIRE(res_new.use_count() == 1);
     }
 }
-// trigger

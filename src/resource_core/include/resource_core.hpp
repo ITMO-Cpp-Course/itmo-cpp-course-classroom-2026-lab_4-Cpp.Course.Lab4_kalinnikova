@@ -1,10 +1,10 @@
 #pragma once
 
-#include <string>
-#include <stdexcept>
-#include <memory> // умные указатели
-#include <unordered_map> // кеш
 #include <fstream> // для работы с файлами (std::ifstream)
+#include <memory>  // умные указатели
+#include <stdexcept>
+#include <string>
+#include <unordered_map> // кеш
 
 namespace lab4::resource
 {

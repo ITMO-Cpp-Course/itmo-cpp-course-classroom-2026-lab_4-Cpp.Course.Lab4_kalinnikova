@@ -1,7 +1,7 @@
 #include "resource_core.hpp"
-#include <memory> // для shared_ptr, weak_ptr, make_shared
-#include <string>   // для std::string
 #include <fstream> // std::ifstream
+#include <memory>  // для shared_ptr, weak_ptr, make_shared
+#include <string>  // для std::string
 #include <utility> // std::move
 
 namespace lab4::resource
@@ -30,10 +30,7 @@ FileHandle::~FileHandle()
 }
 
 // конструктор перемещения
-FileHandle::FileHandle(FileHandle&& other) noexcept : file_(std::move(other.file_))
-{
-
-}
+FileHandle::FileHandle(FileHandle&& other) noexcept : file_(std::move(other.file_)) {}
 
 // оператор присваивания перемещением
 FileHandle& FileHandle::operator=(FileHandle&& other) noexcept
@@ -59,7 +56,7 @@ void FileHandle::close()
     }
 }
 
-// геттер 
+// геттер
 std::ifstream& FileHandle::get()
 {
     return file_;
@@ -71,7 +68,7 @@ bool FileHandle::is_open() const
     return file_.is_open();
 }
 
-// 
+//
 std::shared_ptr<FileHandle> ResourceManager::get_resource(const std::string& name)
 {
 
